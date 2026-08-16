@@ -1,0 +1,6 @@
+{
+  "name": "Kuis Bisnis Daring dan Pemasaran",
+  "description": "Aplikasi Ujian & Kuis Digital Onboarding dengan Laporan Hasil Siswa dan Portal Admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
